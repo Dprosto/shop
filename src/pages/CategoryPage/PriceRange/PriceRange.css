@@ -1,0 +1,25 @@
+.price-range__input {
+  pointer-events: none;
+  appearance: none;
+  background: transparent;
+}
+
+.price-range__input::-webkit-slider-thumb {
+  appearance: none;
+  pointer-events: auto;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: black;
+  cursor: grab;
+}
+
+.price-range__input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  background: black;
+  cursor: grab;
+}

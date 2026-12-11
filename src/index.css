@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --color-surface: #f0f0f0;
+  --color-muted: #595959;
+  --color-line: #e5e5e5;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  button, select, summary { cursor: pointer; }
+  button:disabled { cursor: default; opacity: .5; }
+  :focus-visible { outline: 2px solid #1559ba; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@utility container-shop {
+  width: min(100% - 32px, 1240px);
+  margin-inline: auto;
+}
+
+@utility heading-shop {
+  font-family: "Arial Black", Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  letter-spacing: -.055em;
+  line-height: .96;
+  text-transform: uppercase;
+}
+
+@utility pill {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-center text-sm font-medium;
+}
+
+@utility pill-black {
+  @apply pill bg-black text-white hover:bg-neutral-800;
+}
+
+@utility pill-outline {
+  @apply pill border border-line hover:bg-surface;
+}
